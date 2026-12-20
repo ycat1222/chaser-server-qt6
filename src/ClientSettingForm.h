@@ -25,8 +25,8 @@ public:
     void SetPortSpin(int num);
     void SetBotSettings(const QString &filePath, const QString &name);
 
-    inline static const QString DEFAULT_BOT_FILE_PATH = QStringLiteral("./2019-U16asahikawaBot/u16asahikawaBot.exe");
-    inline static const QString DEFAULT_BOT_NAME = QStringLiteral("botV4");
+    inline static const QString DEFAULT_BOT_FILE_PATH = QStringLiteral("./Bot/BotV5-INI/u16asahikawaBot.exe");
+    inline static const QString DEFAULT_BOT_NAME = QStringLiteral("botV5");
 
 public slots:
     void SetStandby ();
